@@ -1,0 +1,50 @@
+{
+  "version": "26.12.0.136340",
+  "scanner": "5.1.0",
+  "revision": "46314ac6a2e775868d362ccc6f2d4e58ebdbe382",
+  "analysisId": "176da7be-e209-44d0-a6c6-6fa08a2333dc",
+  "analyzedAt": "2026-12-06T09:49:39-05:00",
+  "status": "SUCCESS",
+  "qualityGate": {
+    "status": "OK",
+    "conditions": [],
+    "ignoredConditions": false,
+    "caycStatus": "compliant"
+  },
+  "metrics": [
+    {
+      "metric": "coverage",
+      "value": "0.0",
+      "bestValue": false
+    },
+    {
+      "metric": "bugs",
+      "value": "0",
+      "bestValue": true
+    },
+    {
+      "metric": "code_smells",
+      "value": "6",
+      "bestValue": false
+    },
+    {
+      "metric": "duplicated_lines_density",
+      "value": "0.0",
+      "bestValue": true
+    },
+    {
+      "metric": "ncloc",
+      "value": "2005"
+    },
+    {
+      "metric": "vulnerabilities",
+      "value": "1",
+      "bestValue": false
+    },
+    {
+      "metric": "security_hotspots",
+      "value": "0",
+      "bestValue": true
+    }
+  ]
+}

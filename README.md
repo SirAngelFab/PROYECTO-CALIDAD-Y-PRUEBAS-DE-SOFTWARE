@@ -21,6 +21,8 @@ npx tsc --noEmit
 npm run build
 ```
 
+Los scripts y reportes de Selenium, Lighthouse y la configuración de SonarQube se explican en [Pruebas de calidad](pruebas/README.md).
+
 ## Rutas
 
 - `/` — inicio
